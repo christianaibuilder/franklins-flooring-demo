@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Franklin's Flooring LLC | Floors, Tile & Bathrooms in Largo, FL</title>
+<meta name="description" content="Franklin's Flooring LLC in Largo, FL: vinyl plank, tile, bathrooms and floor prep. Rated 5.0 from 86 Google reviews. Free estimates: (860) 999-3839.">
+<meta name="theme-color" content="#1c1915">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/beach-room.jpg">
+<style>
+:root{
+  --ink:#1c1915; --ink-2:#2a2621; --cream:#f7f3ec; --paper:#fffdf9; --line:#e6dfd3;
+  --text:#2b2722; --muted:#6b6358; --accent:#e2652c; --accent-d:#c9531d; --star:#f2a516;
+  --radius:18px; --shadow:0 1px 2px rgba(28,25,21,.06),0 10px 30px -12px rgba(28,25,21,.22);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,5vw,46px)}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+section{padding:72px 0}
+@media(min-width:900px){section{padding:104px 0}}
+
+/* buttons: the only orange on the page */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-weight:600;font-size:17px;text-decoration:none;transition:transform .15s ease,background .15s ease}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-call{background:var(--accent);color:#fff;box-shadow:0 10px 24px -10px rgba(226,101,44,.8)}
+.btn-call:hover{background:var(--accent-d);transform:translateY(-1px)}
+.btn-ghost{color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-ghost.dark{color:var(--ink);border-color:var(--ink)}
+.btn-ghost.dark:hover{background:rgba(28,25,21,.06)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* top bar */
+.top{position:absolute;inset:0 0 auto 0;z-index:5;padding:18px 0}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{color:#fff;text-decoration:none;line-height:1}
+.brand b{display:block;font-family:Fraunces,Georgia,serif;font-weight:600;font-size:22px;letter-spacing:-.01em}
+.brand small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.75;margin-top:5px}
+.top-call{color:#fff;text-decoration:none;font-weight:600;font-size:15px;display:none}
+@media(min-width:640px){.top-call{display:inline}}
+
+/* hero */
+.hero{position:relative;min-height:88svh;display:flex;align-items:flex-end;color:#fff;background:var(--ink);overflow:hidden}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 72%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,14,.55) 0%,rgba(20,17,14,.25) 30%,rgba(20,17,14,.72) 62%,rgba(20,17,14,.94) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:44px;width:100%}
+.proof-pill{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.12);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.22);padding:8px 14px;border-radius:999px;font-size:14px;font-weight:500;margin-bottom:20px}
+.stars{color:var(--star);letter-spacing:1px}
+.hero h1{font-size:clamp(40px,8.4vw,78px);max-width:13ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero p.lead{font-size:clamp(17px,2.2vw,20px);max-width:36ch;margin:18px 0 28px;color:rgba(255,255,255,.9)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-note{margin-top:16px;font-size:14px;color:rgba(255,255,255,.75)}
+@media(max-width:480px){.hero-ctas .btn{flex:1 1 100%}}
+
+/* proof number + reviews */
+.reviews{background:var(--paper)}
+.proof{display:grid;gap:28px;align-items:end;margin-bottom:44px}
+@media(min-width:860px){.proof{grid-template-columns:1.1fr 1fr}}
+.big{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.big .num{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(88px,16vw,150px);line-height:.82;color:var(--ink)}
+.big .meta{padding-bottom:6px}
+.big .meta .stars{font-size:26px;display:block;color:var(--star)}
+.big .meta span{font-size:17px;color:var(--muted);font-weight:500}
+.proof p{margin:0;color:var(--muted);font-size:17px;max-width:46ch}
+.cards{display:grid;gap:18px;align-items:start}
+@media(min-width:700px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 22px 20px;box-shadow:var(--shadow)}
+.card-head{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.avatar{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff;background:var(--ink-2);flex:none;font-size:16px}
+.card-head b{display:block;font-size:16px;line-height:1.2}
+.card-head small{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:13px;margin-top:3px}
+.card-head small svg{width:14px;height:14px}
+.card .stars{font-size:17px;margin-bottom:10px;display:block}
+.card blockquote{margin:0;font-size:16.5px;line-height:1.6;color:var(--text)}
+.card .reply{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted)}
+.card .reply b{color:var(--text);font-weight:600}
+.card-photos{display:flex;gap:8px;margin-top:14px}
+.card-photos button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px;overflow:hidden}
+.card-photos img{width:64px;height:64px;object-fit:cover}
+.reviews-foot{margin-top:28px;font-size:14px;color:var(--muted)}
+.reviews-foot a{color:var(--ink);font-weight:600}
+
+/* photo ribbon */
+.ribbon{margin-top:56px;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.ribbon-track{display:flex;gap:14px;width:max-content;animation:slide 60s linear infinite}
+.ribbon:hover .ribbon-track{animation-play-state:paused}
+.ribbon button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px;overflow:hidden;flex:none}
+.ribbon img{height:240px;width:auto;aspect-ratio:3/4;object-fit:cover}
+@keyframes slide{to{transform:translateX(-50%)}}
+.ribbon-cap{font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
+
+/* services */
+.svc-grid{display:grid;gap:16px;margin-top:40px}
+@media(min-width:700px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1040px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+.svc{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.svc button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.svc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.svc div{padding:18px 20px 22px}
+.svc h3{font-size:22px;margin-bottom:6px}
+.svc p{margin:0;color:var(--muted);font-size:15.5px}
+
+/* how he works */
+.how{background:var(--ink);color:#f3eee6}
+.how .kicker{color:#b5ab9c}
+.how-grid{display:grid;gap:36px;margin-top:8px}
+@media(min-width:900px){.how-grid{grid-template-columns:1fr 1fr;align-items:center;gap:64px}}
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:18px}
+.steps li{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start}
+.steps i{font-style:normal;width:40px;height:40px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);display:grid;place-items:center;font-weight:600;font-size:15px}
+.steps b{display:block;font-size:17px;color:#fff}
+.steps span{color:#cfc6b8;font-size:15.5px}
+.how figure{margin:0;border-radius:var(--radius);overflow:hidden;position:relative}
+.how figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.how figcaption{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(20,17,14,.82);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);padding:14px 16px;border-radius:12px;font-size:14.5px;line-height:1.5}
+.how figcaption small{display:block;color:#b5ab9c;margin-top:6px;font-size:12.5px}
+
+/* area + hours */
+.info{display:grid;gap:18px}
+@media(min-width:860px){.info{grid-template-columns:1.2fr 1fr}}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.panel h3{font-size:26px;margin-bottom:10px}
+.panel p{margin:0 0 10px;color:var(--muted)}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:9px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.off td:last-child{color:var(--muted);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.chips span{background:var(--cream);border:1px solid var(--line);padding:6px 12px;border-radius:999px;font-size:14px}
+
+/* call block */
+.cta{background:var(--paper);text-align:center}
+.cta h2{max-width:18ch;margin:0 auto}
+.cta p{color:var(--muted);font-size:18px;margin:16px auto 28px;max-width:40ch}
+.cta .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.cta .phone{display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(34px,7vw,56px);font-weight:600;color:var(--ink);text-decoration:none;margin-bottom:24px}
+
+footer{background:var(--ink);color:#b5ab9c;font-size:14px;padding:40px 0 calc(96px + env(safe-area-inset-bottom))}
+footer .wrap{display:grid;gap:10px}
+footer b{color:#fff;font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:600}
+footer a{color:#e9e2d6}
+footer .preview{margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;color:#8f8676}
+@media(min-width:760px){footer{padding-bottom:40px}}
+
+/* sticky phone bar */
+.dock{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;display:flex;gap:10px;transform:translateY(140%);transition:transform .3s ease}
+.dock.show{transform:none}
+.dock .btn{flex:1;min-height:52px;font-size:16px;box-shadow:0 10px 30px -8px rgba(0,0,0,.5)}
+.dock .btn-text{background:#fff;color:var(--ink);border:1px solid var(--line)}
+@media(min-width:760px){.dock{display:none}}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(14,12,10,.94);display:none;align-items:center;justify-content:center;padding:56px 12px 24px}
+.lb.open{display:flex}
+.lb img{max-height:100%;max-width:100%;border-radius:10px;object-fit:contain}
+.lb button{position:absolute;border:0;background:rgba(255,255,255,.14);color:#fff;width:46px;height:46px;border-radius:50%;font-size:24px;cursor:pointer;display:grid;place-items:center}
+.lb .x{top:10px;right:10px}
+.lb .prev{left:10px;top:50%;transform:translateY(-50%)}
+.lb .next{right:10px;top:50%;transform:translateY(-50%)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.ribbon-track{animation:none}.ribbon{overflow-x:auto}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Franklin's Flooring LLC, top of page"><b>Franklin's Flooring</b><small>LLC &middot; Largo, Florida</small></a>
+    <a class="top-call" href="tel:+18609993839">(860) 999-3839</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Introduction">
+  <img class="hero-img" src="assets/beach-room.jpg" alt="New grey plank floor in a bright beachfront room, installed by Franklin's Flooring" fetchpriority="high">
+  <div class="wrap">
+    <div class="proof-pill"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0 from 86 Google reviews</div>
+    <h1>New floors that make the whole house feel new.</h1>
+    <p class="lead">Vinyl plank, tile and bathrooms in Largo, installed by Franklin and his crew with careful prep, precise cuts and a clean finish.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-call" href="tel:+18609993839"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call for a free estimate</a>
+      <a class="btn btn-ghost" href="#reviews">Read the reviews</a>
+    </div>
+    <p class="hero-note">(860) 999-3839 &middot; Mon&ndash;Fri, 5 AM&ndash;7 PM</p>
+  </div>
+</section>
+
+<section class="reviews" id="reviews" aria-labelledby="rev-h">
+  <div class="wrap">
+    <div class="proof rv">
+      <div>
+        <p class="kicker">What customers say</p>
+        <div class="big" aria-label="Rated 5.0 out of 5 from 86 Google reviews">
+          <span class="num">5.0</span>
+          <span class="meta"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>86 Google reviews</span></span>
+        </div>
+      </div>
+      <div>
+        <h2 id="rev-h" style="margin-bottom:12px">Customers keep saying the same thing.</h2>
+        <p>Word for word from their Google profile, trimmed where marked with &hellip;</p>
+      </div>
+    </div>
+
+    <div class="cards">
+      <article class="card rv">
+        <div class="card-head"><span class="avatar" style="background:#5b4a3a">J</span><div><b>James</b><small><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.3c0-.8-.1-1.5-.2-2.2H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.3-4.8 3.3-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7.1H2.1a11 11 0 0 0 0 9.9z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>Google review &middot; 2026</small></div></div>
+        <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;I needed new floors asap due to a bad previous install&hellip; proposals had detailed breakdowns of scope items along with pricing per line item&hellip; The floors look great and I would highly recommend them&hellip;&rdquo;</blockquote>
+        <div class="card-photos"><button data-full="assets/plank-room.jpg" aria-label="Open James's photo of the finished floor"><img src="assets/plank-room-sm.jpg" alt="" loading="lazy"></button></div>
+      </article>
+
+      <article class="card rv">
+        <div class="card-head"><span class="avatar" style="background:#7a5a3f">M</span><div><b>Maggie Hendricks</b><small><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.3c0-.8-.1-1.5-.2-2.2H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.3-4.8 3.3-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7.1H2.1a11 11 0 0 0 0 9.9z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>Google review &middot; 2026</small></div></div>
+        <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;&hellip;installing the most beautiful floors in my home. He does such beautiful and conscientious work&hellip; This is the second time I have had Franklin do some kind of flooring for me.&rdquo;</blockquote>
+        <div class="card-photos"><button data-full="assets/bedroom-wood.jpg" aria-label="Open Maggie's first photo"><img src="assets/bedroom-wood-sm.jpg" alt="" loading="lazy"></button><button data-full="assets/den-wood.jpg" aria-label="Open Maggie's second photo"><img src="assets/den-wood-sm.jpg" alt="" loading="lazy"></button></div>
+        <p class="reply"><b>Owner replied:</b> &ldquo;Thank you so much for choosing Franklin&rsquo;s Flooring again!&rdquo;</p>
+      </article>
+
+      <article class="card rv">
+        <div class="card-head"><span class="avatar" style="background:#3f4a4f">M</span><div><b>Mary Godfrey</b><small><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.3c0-.8-.1-1.5-.2-2.2H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.3-4.8 3.3-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7.1H2.1a11 11 0 0 0 0 9.9z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>Google review &middot; 2026</small></div></div>
+        <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;&hellip;to replace my office floor and bathroom flr with ceramic tile&hellip; Job was done in 3 days&hellip; They worked nonstop and did a beautiful, flawless job&hellip; If I could give them 10 stars, I would!&rdquo;</blockquote>
+        <p class="reply"><b>Owner replied:</b> &ldquo;Thank you Mary it was our pleasure working on your home.&rdquo;</p>
+      </article>
+
+      <article class="card rv">
+        <div class="card-head"><span class="avatar" style="background:#6b4e2e">J</span><div><b>J H</b><small><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.3c0-.8-.1-1.5-.2-2.2H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.3-4.8 3.3-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7.1H2.1a11 11 0 0 0 0 9.9z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>Google review &middot; 2026</small></div></div>
+        <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;Franklin and his team did a fantastic job on our projects! I had some very specific ideas and they made them a reality. The quality of work is great&hellip;&rdquo;</blockquote>
+        <div class="card-photos"><button data-full="assets/bath-checker.jpg" aria-label="Open J H's first photo"><img src="assets/bath-checker-sm.jpg" alt="" loading="lazy"></button><button data-full="assets/bath-checker-2.jpg" aria-label="Open J H's second photo"><img src="assets/bath-checker-2-sm.jpg" alt="" loading="lazy"></button><button data-full="assets/bath-white.jpg" aria-label="Open J H's third photo"><img src="assets/bath-white-sm.jpg" alt="" loading="lazy"></button></div>
+      </article>
+
+      <article class="card rv">
+        <div class="card-head"><span class="avatar" style="background:#4a3f5b">C</span><div><b>Chantal Valtin</b><small><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.3c0-.8-.1-1.5-.2-2.2H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.3-4.8 3.3-8.1z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7.1H2.1a11 11 0 0 0 0 9.9z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7.1l3.7 2.8C6.7 7.3 9.1 5.4 12 5.4z"/></svg>Google review &middot; 2026</small></div></div>
+        <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>&ldquo;Franklin was a pleasure to work with! Great installation of our&hellip; flooring, clean and fast. Highly recommended.&rdquo;</blockquote>
+        <div class="card-photos"><button data-full="assets/living-lvp.jpg" aria-label="Open Chantal's photo"><img src="assets/living-lvp-sm.jpg" alt="" loading="lazy"></button></div>
+        <p class="reply"><b>Owner replied:</b> &ldquo;Thank you Chantal for your kind words.&rdquo;</p>
+      </article>
+
+      <article class="card rv" style="background:var(--ink);color:#f3eee6;border-color:var(--ink)">
+        <p class="kicker" style="color:#b5ab9c;margin-bottom:8px">And 81 more like these</p>
+        <h3 style="font-size:24px;margin-bottom:10px">Hear it from the next neighbor, or call Franklin yourself.</h3>
+        <p style="margin:0 0 18px;color:#cfc6b8;font-size:15.5px">Free estimates. Ask him what your floor will take.</p>
+        <a class="btn btn-call" href="tel:+18609993839" style="width:100%">Call (860) 999-3839</a>
+      </article>
+    </div>
+
+    <p class="reviews-foot">Reviews and photos from <a href="https://maps.google.com/?cid=2075564509066704063" target="_blank" rel="noopener">Franklin's Flooring LLC on Google</a>. Tap any photo to see it bigger.</p>
+  </div>
+
+  <div class="ribbon rv" aria-label="Photos of finished jobs">
+    <div class="ribbon-track" id="ribbon"></div>
+  </div>
+  <p class="ribbon-cap">Real finished jobs, from their Google profile and customers' reviews.</p>
+</section>
+
+<section id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <p class="kicker rv">What Franklin does</p>
+    <h2 id="svc-h" class="rv" style="max-width:20ch">One room or the whole house, from tear-out to baseboards.</h2>
+    <div class="svc-grid">
+      <article class="svc rv"><button data-full="assets/living-wood.jpg" aria-label="See the vinyl plank photo bigger"><img src="assets/living-wood-sm.jpg" alt="Wood-look plank floor through an open living room" loading="lazy"></button><div><h3>Vinyl plank &amp; wood-look floors</h3><p>Plank floors for living rooms, bedrooms, offices and mobile homes.</p></div></article>
+      <article class="svc rv"><button data-full="assets/bath-herringbone.jpg" aria-label="See the tile photo bigger"><img src="assets/bath-herringbone-sm.jpg" alt="Herringbone wood-look tile in a bathroom with a double vanity" loading="lazy"></button><div><h3>Tile floors</h3><p>Ceramic tile laid out, cut and set for kitchens, baths and offices.</p></div></article>
+      <article class="svc rv"><button data-full="assets/shower-glass.jpg" aria-label="See the shower photo bigger"><img src="assets/shower-glass-sm.jpg" alt="Marble-look tiled walk-in shower with a glass enclosure" loading="lazy"></button><div><h3>Bathrooms &amp; showers</h3><p>Tiled showers, floors and vanities, done as one project.</p></div></article>
+      <article class="svc rv"><button data-full="assets/hallway.jpg" aria-label="See the hallway photo bigger"><img src="assets/hallway-sm.jpg" alt="Long hallway with new plank flooring running into the kitchen" loading="lazy"></button><div><h3>Old floor removal &amp; prep</h3><p>Tear-out of the old floor, leveling and vapor barrier, so the new floor goes down flat.</p></div></article>
+      <article class="svc rv"><button data-full="assets/kitchen.jpg" aria-label="See the kitchen photo bigger"><img src="assets/kitchen-sm.jpg" alt="Kitchen with white cabinets, a butcher-block island and new tile floor" loading="lazy"></button><div><h3>Kitchens</h3><p>New kitchen floors and kitchen remodel work.</p></div></article>
+      <article class="svc rv"><button data-full="assets/office.jpg" aria-label="See the office photo bigger"><img src="assets/office-sm.jpg" alt="Open office with new grey plank flooring" loading="lazy"></button><div><h3>Homes &amp; businesses</h3><p>Residential rooms and commercial spaces like offices, with baseboards finished to match.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="how" aria-labelledby="how-h">
+  <div class="wrap how-grid">
+    <div class="rv">
+      <p class="kicker">How a job goes</p>
+      <h2 id="how-h">You see the costs before the work.</h2>
+      <ol class="steps">
+        <li><i>1</i><div><b>Free estimate</b><span>Call or text Franklin and he comes out to look at the space.</span></div></li>
+        <li><i>2</i><div><b>A line-by-line proposal</b><span>Every part of the job is listed with its own price, so you see where the money goes.</span></div></li>
+        <li><i>3</i><div><b>Photos before any extra work</b><span>If the old floor hides a problem, you get pictures, video and a fix before anything is added.</span></div></li>
+        <li><i>4</i><div><b>Clean install, clean finish</b><span>Careful prep, precise cuts and baseboards back on.</span></div></li>
+      </ol>
+    </div>
+    <figure class="rv">
+      <img src="assets/bath-white.jpg" alt="Finished bathroom with a tiled shower, glass door and new floor" loading="lazy">
+      <figcaption>&ldquo;If unknown conditions came up during demo pictures and videos along with a solution was offered before addition scope was added.&rdquo;<small>James, Google review</small></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="area" aria-label="Service area and hours">
+  <div class="wrap info">
+    <div class="panel rv">
+      <p class="kicker">Where</p>
+      <h3>Based in Largo, Florida</h3>
+      <p>A local Pinellas County crew working on homes and businesses around Tampa Bay. Not sure if you're in range? Just call.</p>
+      <div class="chips"><span>Largo</span><span>Clearwater</span><span>Pinellas County</span><span>Tampa Bay</span></div>
+    </div>
+    <div class="panel rv">
+      <p class="kicker">When</p>
+      <h3>Hours</h3>
+      <table class="hours">
+        <tr><td>Monday &ndash; Friday</td><td>5 AM &ndash; 7 PM</td></tr>
+        <tr class="off"><td>Saturday</td><td>Closed</td></tr>
+        <tr class="off"><td>Sunday</td><td>Closed</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="call" aria-labelledby="cta-h">
+  <div class="wrap rv">
+    <p class="kicker">Free estimate</p>
+    <h2 id="cta-h">Tell Franklin about your floor.</h2>
+    <p>Call, or text a few photos of the room. He'll tell you what it takes.</p>
+    <a class="phone" href="tel:+18609993839">(860) 999-3839</a>
+    <div class="row">
+      <a class="btn btn-call" href="tel:+18609993839"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call now</a>
+      <a class="btn btn-ghost dark" href="sms:+18609993839">Text photos</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <b>Franklin's Flooring LLC</b>
+    <span>&ldquo;Laying the foundation to your comfort.&rdquo;</span>
+    <span>Largo, FL 33770 &middot; <a href="tel:+18609993839">(860) 999-3839</a> &middot; <a href="mailto:franklinsflooringllc@gmail.com">franklinsflooringllc@gmail.com</a></span>
+    <span><a href="https://maps.google.com/?cid=2075564509066704063" target="_blank" rel="noopener">Google</a> &middot; <a href="https://www.facebook.com/p/Franklins-Flooring-LLC-100088405726770/" target="_blank" rel="noopener">Facebook</a></span>
+    <p class="preview">Preview built for Franklin's Flooring LLC by Prestigious AI Solutions &middot; prestigiousaisolutions.com</p>
+  </div>
+</footer>
+
+<div class="dock" id="dock" aria-hidden="true">
+  <a class="btn btn-call" href="tel:+18609993839" tabindex="-1">Call Franklin</a>
+  <a class="btn btn-text" href="sms:+18609993839" tabindex="-1">Text</a>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="x" aria-label="Close">&times;</button>
+  <button class="prev" aria-label="Previous photo">&#8249;</button>
+  <img alt="">
+  <button class="next" aria-label="Next photo">&#8250;</button>
+</div>
+
+<script>
+(function(){
+  // ribbon of real job photos
+  var pics=["beach-room","bath-checker","living-wood","shower-glass","kitchen","bedroom-wood","bath-herringbone","office","living-lvp","hallway","den-wood","bath-white","plank-room","bath-checker-2"];
+  var r=document.getElementById('ribbon'),h='';
+  for(var k=0;k<2;k++)pics.forEach(function(p){h+='<button data-full="assets/'+p+'.jpg"'+(k?' tabindex="-1" aria-hidden="true"':' aria-label="See this job bigger"')+'><img src="assets/'+p+'-sm.jpg" alt="" loading="lazy"></button>';});
+  r.innerHTML=h;
+
+  // lightbox: tap any photo, it opens bigger
+  var lb=document.getElementById('lb'),im=lb.querySelector('img'),list=[],i=0,last;
+  function all(){return Array.prototype.slice.call(document.querySelectorAll('[data-full]:not([aria-hidden])')).map(function(b){return b.getAttribute('data-full')});}
+  function show(){im.src=list[i];}
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('[data-full]');
+    if(b){list=all();i=Math.max(0,list.indexOf(b.getAttribute('data-full')));last=b;show();lb.classList.add('open');lb.querySelector('.x').focus();return;}
+    if(e.target===lb||e.target.closest('.x')){lb.classList.remove('open');if(last)last.focus();}
+    if(e.target.closest('.next')){i=(i+1)%list.length;show();}
+    if(e.target.closest('.prev')){i=(i-1+list.length)%list.length;show();}
+  });
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('open'))return;
+    if(e.key==='Escape'){lb.classList.remove('open');if(last)last.focus();}
+    if(e.key==='ArrowRight'){i=(i+1)%list.length;show();}
+    if(e.key==='ArrowLeft'){i=(i-1+list.length)%list.length;show();}
+  });
+  var sx=null;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  lb.addEventListener('touchend',function(e){if(sx===null)return;var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50){i=(i+(d<0?1:-1)+list.length)%list.length;show();}sx=null;});
+
+  // reveal on scroll
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el)});
+  } else els.forEach(function(el){el.classList.add('in')});
+
+  // phone dock after the hero
+  var dock=document.getElementById('dock'),hero=document.querySelector('.hero');
+  function d(){var on=hero.getBoundingClientRect().bottom<0;dock.classList.toggle('show',on);dock.setAttribute('aria-hidden',on?'false':'true');dock.querySelectorAll('a').forEach(function(a){a.tabIndex=on?0:-1});}
+  window.addEventListener('scroll',d,{passive:true});d();
+})();
+</script>
+</body>
+</html>
