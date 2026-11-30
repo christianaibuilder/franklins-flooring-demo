@@ -173,6 +173,7 @@ footer .preview{margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,2
 .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.ribbon-track{animation:none}.ribbon{overflow-x:auto}html{scroll-behavior:auto}}
+@media(min-width:900px){.hero-img{object-position:50% 70%}}
 /* 2026-11-30: tidy bottom (desktop hero collage removed at his call; full-bleed photo kept) */
 .cta .row{margin-top:4px}
 @media(min-width:900px){section.cta{padding:72px 0}}
@@ -190,7 +191,7 @@ footer .preview{margin-top:16px;padding-top:16px;border-top:1px solid rgba(255,2
 
 <main id="top">
 <section class="hero" aria-label="Introduction">
-  <img class="hero-img" src="assets/beach-room.jpg" alt="New grey plank floor in a bright beachfront room, installed by Franklin's Flooring" fetchpriority="high">
+  <picture><source media="(min-width:900px)" srcset="assets/living-wood.jpg"><img class="hero-img" src="assets/beach-room.jpg" alt="New grey plank floor in a bright beachfront room, installed by Franklin's Flooring" fetchpriority="high"></picture>
   <div class="wrap">
   <div class="hero-text">
     <div class="proof-pill"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> 5.0 from 86 Google reviews</div>
